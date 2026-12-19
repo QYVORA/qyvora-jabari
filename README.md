@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/jabari.png" alt="JABARI" width="240">
+</p>
+
 # JABARI — Android Security Assessment Framework
 
 **Android Security Research, Assessment & Attack-Surface Framework**
@@ -133,8 +137,7 @@ jabari assess ip 192.168.1.50 -y --profile deep --json
 
 The interactive console is retired and unavailable in this release. The
 per-tool TUI is excluded from builds (`//go:build ignore`), and a bare `jabari`
-invocation prints CLI usage; the console sources are disabled pending the
-redirect of qyvora-tui to the future AI orchestration layer.
+invocation prints CLI usage; the console sources are disabled per Decision D1 (2026-12-19): frameworks are one-shot CLIs and the interactive TUI belongs exclusively to qyvora-ai.
 
 Example terminal output:
 
